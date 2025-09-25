@@ -1,0 +1,22 @@
+graph TD
+    subgraph 第一阶段: 定量文献计量分析 (Phase 1: Quantitative Bibliometric Analysis)
+        A[<b>数据源</b><br/>Web of Science (WoS) 核心合集<br/><i>2021-2025年, 中/马, PBL/OBE/AI</i>] --> B{<b>数据处理与分析</b><br/>工具: VOSviewer + Bibliometrix (R包)};
+        B --> C[<b>产出: 宏观研究图景</b><br/>- 研究规模与影响 (NP, CPP, CAGR)<br/>- 合作网络与国际化 (MCP%, 网络图)<br/>- 关注焦点与演进 (主题聚类)];
+    end
+
+    subgraph 第二阶段: 定性聚焦型证据综述 (Phase 2: Qualitative Focused Evidence Review)
+        D{<b>优势范式判定</b><br/>标准: RCA, CAGR, CPP, MCP%等综合指标} --> E[<b>文献筛选</b><br/>(15-25篇/范式)<br/><i>借鉴PRISMA流程</i>];
+        E --> F{<b>定性分析</b><br/>方法: 主题分析法<br/><i>(Thematic Analysis)</i>};
+        F --> G[<b>产出: 微观实践洞见</b><br/>- 有效策略<br/>- 适用情境<br/>- 边界条件<br/>- 潜在风险];
+    end
+
+    subgraph 第三阶段: 证据整合与建议生成 (Phase 3: Integration & Recommendation)
+        H{<b>证据整合</b><br/><i>(整合矩阵分析)</i>} --> I[<b>产出: 一体化结论与建议</b><br/>- 多维度结构化清单 (6-10条)<br/>- "如果-那么"形式];
+    end
+
+    C -- <i>为判定提供数据基础</i> --> D;
+    G -- <i>提供定性证据</i> --> H;
+    C -- <i>提供定量证据</i> --> H;
+
+    style A fill:#D6EAF8,stroke:#3498DB
+    style I fill:#D5F5E3,stroke:#2ECC71
